@@ -13,6 +13,6 @@ K porovnání pohybu pěšáků ve 4K slouží `Pohyb-A.cmd`, `Pohyb-B.cmd` a `P
 
 ### Přechod z předchozí verze
 
-Starší vydání používají jiné soubory. Pro novou samostatnou instalaci vždy použij ZIP výše. Původní místní hlášení nech v jejich původní složce.
+Pokud máš Unity v110, zavři hru a spusť původní `AKTUALIZOVAT.bat`. První krok nahradí dosavadní herní soubory přechodovým spouštěčem. Po spuštění stáhne podepsanou hru do podsložky `DX12`. Při výpadku stahování spusť aktualizaci znovu. Místní složka `reporty` zůstane zachovaná. Nová hlášení patří do `DX12/reporty-dx12`.
 
 [Podrobnosti vydání R14](https://github.com/filiptrnka680/Delta67-hra/releases/tag/dx12)
