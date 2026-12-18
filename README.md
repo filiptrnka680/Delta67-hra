@@ -9,7 +9,7 @@ Taktická hra pro Windows x64 s DirectX 12. Pro místní zápas můžeš hrát s
 3. Po instalaci hru otevřeš přes `Delta67.exe`. Pro další aktualizace znovu spusť `AKTUALIZOVAT.cmd`. Aktualizátor kontroluje podpis vydání a stahuje jen potřebné části.
 4. V nabídce vyber hru s boty, stranu a výstroj. Ovládání najdeš pod F2. F1 ukládá hlášení a případné přílohy místně do `reporty-dx12`.
 
-K porovnání pohybu pěšáků ve 4K slouží `Pohyb-A.cmd`, `Pohyb-B.cmd` a `Pohyb-C.cmd`. B má výraznější přenos váhy než A. C přidává předklon.
+Od vydání 3 používají USA i VC ve výchozím nastavení pohyb B. K porovnání pohybu pěšáků ve 4K slouží `Pohyb-A.cmd`, `Pohyb-B.cmd` a `Pohyb-C.cmd`. B má výraznější přenos váhy než A. C přidává předklon.
 
 ### Přechod z předchozí verze
 
